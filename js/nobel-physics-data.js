@@ -97,7 +97,7 @@ window.NOBEL_PHYSICS = [
   { year: 1973, awards: [
     { names: ["Leo Esaki", "Ivar Giaever"], why: "Discoveries regarding tunnelling phenomena in semiconductors and superconductors" },
     { names: ["Brian D. Josephson"], why: "Theoretical predictions of supercurrents through a tunnel barrier (Josephson effects)" }] },
-  { year: 1974, awards: [{ names: ["Martin Ryle", "Antony Hewish"], why: "Pioneering research in radio astrophysics: aperture synthesis, and the discovery of pulsars" }] },
+  { year: 1974, awards: [{ names: ["Martin Ryle", "Antony Hewish"], why: "Pioneering research in radio astrophysics, Ryle for aperture synthesis and Hewish for the discovery of pulsars" }] },
   { year: 1975, awards: [{ names: ["Aage N. Bohr", "Ben R. Mottelson", "James Rainwater"], why: "Connection between collective and particle motion in atomic nuclei" }] },
   { year: 1976, awards: [{ names: ["Burton Richter", "Samuel C. C. Ting"], why: "Discovery of a heavy elementary particle of a new kind (J/ψ)" }] },
   { year: 1977, awards: [{ names: ["Philip W. Anderson", "Nevill F. Mott", "John H. van Vleck"], why: "Theoretical investigations of the electronic structure of magnetic and disordered systems" }] },
@@ -140,7 +140,7 @@ window.NOBEL_PHYSICS = [
   { year: 2000, awards: [
     { names: ["Zhores I. Alferov", "Herbert Kroemer"], why: "Developing semiconductor heterostructures used in high-speed and opto-electronics" },
     { names: ["Jack S. Kilby"], why: "Part in the invention of the integrated circuit" }] },
-  { year: 2001, awards: [{ names: ["Eric A. Cornell", "Wolfgang Ketterle", "Carl E. Wieman"], why: "Achievement of Bose–Einstein condensation in dilute gases of alkali atoms" }] },
+  { year: 2001, awards: [{ names: ["Eric A. Cornell", "Wolfgang Ketterle", "Carl E. Wieman"], why: "Achievement of Bose-Einstein condensation in dilute gases of alkali atoms" }] },
   { year: 2002, awards: [
     { names: ["Raymond Davis Jr.", "Masatoshi Koshiba"], why: "Pioneering contributions to astrophysics, in particular the detection of cosmic neutrinos" },
     { names: ["Riccardo Giacconi"], why: "Pioneering contributions to astrophysics, leading to the discovery of cosmic X-ray sources" }] },
@@ -156,7 +156,7 @@ window.NOBEL_PHYSICS = [
     { names: ["Makoto Kobayashi", "Toshihide Maskawa"], why: "Discovery of the origin of the broken symmetry which predicts at least three families of quarks" }] },
   { year: 2009, awards: [
     { names: ["Charles K. Kao"], why: "Groundbreaking achievements concerning the transmission of light in fibers for optical communication" },
-    { names: ["Willard S. Boyle", "George E. Smith"], why: "Invention of an imaging semiconductor circuit – the CCD sensor" }] },
+    { names: ["Willard S. Boyle", "George E. Smith"], why: "Invention of an imaging semiconductor circuit, the CCD sensor" }] },
   { year: 2010, awards: [{ names: ["Andre Geim", "Konstantin Novoselov"], why: "Groundbreaking experiments regarding the two-dimensional material graphene" }] },
   { year: 2011, awards: [{ names: ["Saul Perlmutter", "Brian P. Schmidt", "Adam G. Riess"], why: "Discovery of the accelerating expansion of the Universe through observations of distant supernovae" }] },
   { year: 2012, awards: [{ names: ["Serge Haroche", "David J. Wineland"], why: "Experimental methods that enable measuring and manipulation of individual quantum systems" }] },

@@ -264,9 +264,9 @@ class SchrodingerSimulator {
       if (type === 'tunneling') {
         const T = this.theoryT();
         const cls = this.energy < this.V0
-          ? 'Below the barrier top: a classical particle would always bounce back.'
-          : 'Above the barrier top: a classical particle would always get through.';
-        th.textContent = `Exact theory for this packet: T = ${(T * 100).toFixed(1)}%. ${cls}`;
+          ? 'The electron is below the barrier top, so a classical particle would always bounce back.'
+          : 'The electron is above the barrier top, so a classical particle would always get through.';
+        th.textContent = `Exact theory for this packet gives T = ${(T * 100).toFixed(1)}%. ${cls}`;
       } else if (type === 'well') {
         th.textContent = 'Parts of the packet with energy above the wall height escape; the rest stays bound in the well, leaking only a little way into the walls.';
       } else {

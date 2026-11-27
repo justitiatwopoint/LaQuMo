@@ -177,7 +177,7 @@ class MaxCutQAOASimulator {
     const cut = res.expectedCut;
 
     if (this.cutOut) this.cutOut.textContent = `${cut.toFixed(4)} / 4.0`;
-    if (this.ratioOut) this.ratioOut.textContent = `${((cut / 4.0) * 100).toFixed(2)}% (GW Bound: 87.856%)`;
+    if (this.ratioOut) this.ratioOut.textContent = `${((cut / 4.0) * 100).toFixed(2)}% (GW bound 87.856%)`;
 
     const topState = res.bitProbs[0];
     const topStr = topState.x.toString(2).padStart(4, '0');

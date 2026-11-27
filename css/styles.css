@@ -1585,7 +1585,7 @@ html:not([data-theme="dark"]) .badge-dot { box-shadow: none; }
 /* Virtual Lab overlay labels on phones (needs extra specificity over simulations.css) */
 @media (max-width: 760px) {
   html .sim-overlay-hud .hud-pill { font-size: 0.66rem; padding: 3px 8px; line-height: 1.4; max-width: 48%; }
-  html .sim-overlay-hud .hud-pill:first-child { display: none; } /* "Drag canvas to rotate" hint */
+  html .sim-overlay-hud .hud-pill:first-child:not(.hud-data) { display: none; } /* captions and "drag to rotate" hints; keep live readouts */
 }
 
 /* Contact form: honest feedback (readable in both themes) + hidden spam trap */
@@ -1662,6 +1662,10 @@ html .brand-text {
   color: var(--text-primary);
 }
 .footer .brand-icon svg.brand-q { height: 28px; }
+/* Long-tailed Q: let the wordmark sit over the end of the tail */
+.brand-icon svg.brand-q { margin-right: -0.62em; }
+.brand-icon { font-size: 32px; }
+.footer .brand-icon { font-size: 28px; }
 .footer .brand-text { font-size: 1.45rem; }
 
 /* Theme switch: a softly blinking dot instead of emoji */
@@ -1691,6 +1695,17 @@ html .brand-text {
 }
 @media (max-width: 760px) {
   .brand-icon svg.brand-q { height: 27px; }
+  .brand-icon { font-size: 27px; }
   html .brand-text { font-size: 1.4rem; }
   .theme-toggle-btn .theme-text { display: inline; }
 }
+
+/* Social links in the footer (X, YouTube): one colour, follows the theme */
+.footer-social { display: inline-flex; align-items: center; gap: 14px; margin-left: 18px; vertical-align: middle; }
+.footer-social a { display: inline-flex; color: var(--text-secondary); opacity: .85; transition: color .2s ease, opacity .2s ease, transform .2s ease; }
+.footer-social a:hover, .footer-social a:focus-visible { color: var(--text-primary); opacity: 1; transform: translateY(-1px); }
+.footer-social svg { width: 18px; height: 18px; fill: currentColor; display: block; }
+
+/* Keep footer text clear of the fixed Prof. Schrödinger chat button */
+.footer { padding-bottom: 108px; }
+@media (max-width: 768px) { .footer { padding-bottom: 116px; } }

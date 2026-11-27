@@ -10,11 +10,11 @@
 
   const ERAS = [
     { id: "all", label: "All", from: 0, to: 9999 },
-    { id: "e1", label: "1901–1925", from: 1901, to: 1925 },
-    { id: "e2", label: "1926–1950", from: 1926, to: 1950 },
-    { id: "e3", label: "1951–1975", from: 1951, to: 1975 },
-    { id: "e4", label: "1976–2000", from: 1976, to: 2000 },
-    { id: "e5", label: "2001–2026", from: 2001, to: 2026 }
+    { id: "e1", label: "1901 to 1925", from: 1901, to: 1925 },
+    { id: "e2", label: "1926 to 1950", from: 1926, to: 1950 },
+    { id: "e3", label: "1951 to 1975", from: 1951, to: 1975 },
+    { id: "e4", label: "1976 to 2000", from: 1976, to: 2000 },
+    { id: "e5", label: "2001 to 2026", from: 2001, to: 2026 }
   ];
 
   const state = { era: "all", query: "" };

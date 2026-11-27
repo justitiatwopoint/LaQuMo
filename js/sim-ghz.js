@@ -75,7 +75,7 @@ class GHZNoiseSimulator {
     });
     const total = Object.values(P).reduce((s, v) => s + v, 0);
     const rest = document.getElementById('ghz-rest');
-    if (rest) rest.innerHTML = `Other 12 basis states: ${((total - shownSum) * 100).toFixed(1)}% &middot; Total: ${(total * 100).toFixed(1)}%`;
+    if (rest) rest.innerHTML = `The other 12 basis states hold ${((total - shownSum) * 100).toFixed(1)}% &middot; total ${(total * 100).toFixed(1)}%`;
     const agree = document.getElementById('ghz-agree');
     if (agree) agree.textContent = `${((P['0000'] + P['1111']) * 100).toFixed(1)}%`;
 

@@ -5,7 +5,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LaQuMo | Scientific Virtual Lab</title>
-  <meta name="description" content="LaQuMo (Large Quantum Model) - An interactive web-based educational virtual lab and visualization framework for hybrid quantum-classical machine learning concepts.">
+  <meta name="description" content="LaQuMo (Large Quantum Model) is an interactive web-based educational virtual lab and visualization framework for hybrid quantum-classical machine learning concepts.">
   
   <!-- Inline Safety Fallback (Prevents Canvas Drag-Down & Layout Flashes) -->
   <style>
@@ -58,7 +58,7 @@
   <!-- Navigation Bar -->
   <nav class="navbar" id="navbar">
     <a href="#" class="brand">
-      <div class="brand-icon"><svg class="brand-q" viewBox="39 -646 721.1428571428571 851" aria-hidden="true" focusable="false"><path transform="scale(1,-1)" d="M481 10Q508 -44 546.5 -86.0Q585 -128 628.0 -151.5Q671 -175 710 -175Q720 -175 729.0 -174.5Q738 -174 745 -173Q748 -171 749.5 -176.5Q751 -182 749 -183Q730 -188 709.5 -191.5Q689 -195 667 -195Q617 -195 562.5 -172.0Q508 -149 457.0 -105.5Q406 -62 365 2ZM366 -12Q294 -12 235.5 13.5Q177 39 135.5 84.0Q94 129 71.5 187.5Q49 246 49 312Q49 393 80.5 454.0Q112 515 164.0 555.5Q216 596 278.0 616.0Q340 636 401 636Q475 636 533.5 609.5Q592 583 633.0 538.0Q674 493 695.5 436.0Q717 379 717 319Q717 249 689.0 189.0Q661 129 612.5 84.0Q564 39 500.5 13.5Q437 -12 366 -12ZM400 12Q460 12 507.5 44.0Q555 76 582.5 138.5Q610 201 610 290Q610 383 580.0 455.0Q550 527 494.0 568.5Q438 610 360 610Q263 610 209.5 540.5Q156 471 156 348Q156 276 174.0 214.5Q192 153 224.5 107.0Q257 61 301.5 36.5Q346 12 400 12Z"/></svg></div>
+      <div class="brand-icon"><svg class="brand-q" viewBox="49 -636 1402.8 881" aria-hidden="true" focusable="false"><path transform="scale(1,-1)" d="M292 12Q321 7 361.0 3.0Q401 -1 451 4Q519 -40 612.5 -80.5Q706 -121 812.0 -152.5Q918 -184 1025.5 -201.5Q1133 -219 1228 -219Q1366 -219 1447 -194Q1449 -193 1451.0 -198.5Q1453 -204 1450 -205Q1433 -211 1398.5 -220.5Q1364 -230 1309.0 -237.5Q1254 -245 1176 -245Q1105 -245 1013.5 -235.0Q922 -225 812.0 -197.5Q702 -170 572.0 -119.5Q442 -69 292 12ZM366 -12Q294 -12 235.5 13.5Q177 39 135.5 84.0Q94 129 71.5 187.5Q49 246 49 312Q49 393 80.5 454.0Q112 515 164.0 555.5Q216 596 278.0 616.0Q340 636 401 636Q475 636 533.5 609.5Q592 583 633.0 538.0Q674 493 695.5 436.0Q717 379 717 319Q717 249 689.0 189.0Q661 129 612.5 84.0Q564 39 500.5 13.5Q437 -12 366 -12ZM401 9Q469 9 523.0 41.5Q577 74 609.0 137.0Q641 200 641 291Q641 385 606.5 457.5Q572 530 508.5 571.5Q445 613 359 613Q248 613 186.5 541.5Q125 470 125 347Q125 276 144.5 214.5Q164 153 201.0 106.5Q238 60 289.0 34.5Q340 9 401 9Z"/></svg></div>
       <span class="brand-text">LaQuMo</span>
       <span class="brand-tag">VIRTUAL LAB</span>
     </a>
@@ -91,7 +91,7 @@
       </div>
 
       <h1 class="hero-title">
-        LaQuMo: Large Quantum Model
+        LaQuMo<br>Large Quantum Model
       </h1>
 
       <p class="hero-subtitle">
@@ -139,14 +139,14 @@
         <span class="section-tag">// THE QUBIT</span>
         <h2 class="section-title">The Bloch Sphere</h2>
         <p class="section-desc">
-          Every state of a single qubit is a point on a sphere. Here the state precesses about the vertical axis, as a spin does in a magnetic field:
-          its polar angle stays fixed while its phase turns at a steady rate.
+          Every state of a single qubit is a point on a sphere. Here the state precesses about the vertical axis, as a spin does in a magnetic field.
+          Its polar angle stays fixed while its phase turns at a steady rate.
         </p>
       </div>
 
       <div class="simulator-wrapper bloch-display">
         <div class="sim-canvas-container bloch-display-canvas">
-          <canvas id="bloch-canvas" aria-label="Animated Bloch sphere: a qubit state precessing about the z-axis" role="img"></canvas>
+          <canvas id="bloch-canvas" aria-label="Animated Bloch sphere showing a qubit state precessing about the z-axis" role="img"></canvas>
         </div>
         <p class="bloch-caption">
           \(|\psi(t)\rangle = \cos\tfrac{\theta}{2}\,|0\rangle + e^{i\omega t}\sin\tfrac{\theta}{2}\,|1\rangle\)
@@ -245,23 +245,23 @@
           <tbody>
             <tr>
               <td><strong>LiH ground-state energy</strong><br><span style="font-size: 0.85em; color: var(--text-muted);">STO-3G basis, \(R = 1.595\)&nbsp;&Aring;</span></td>
-              <td>Hartree&ndash;Fock: &minus;7.862 Ha</td>
-              <td>Full CI: &minus;7.882 Ha</td>
+              <td>Hartree-Fock gives &minus;7.862 Ha</td>
+              <td>Full CI gives &minus;7.882 Ha</td>
               <td><span class="tag-highlight">VQE aims for chemical accuracy</span><br>within 1.6&nbsp;mHa (&asymp;&nbsp;1&nbsp;kcal/mol) of full CI; demonstrated on hardware for small molecules</td>
               <td>Kandala et al. (Nature 2017)</td>
             </tr>
             <tr>
               <td><strong>Max-Cut</strong></td>
-              <td>Goemans&ndash;Williamson: guaranteed &ge;&nbsp;87.856% of the optimum (the best classical guarantee possible if the Unique Games Conjecture holds)</td>
-              <td>Exact optimum: NP-hard to compute</td>
-              <td><span class="tag-highlight">QAOA, depth 1, 3-regular graphs</span><br>guaranteed &ge;&nbsp;69.24%; higher depths can do better, but no proven advantage over Goemans&ndash;Williamson</td>
-              <td>Goemans &amp; Williamson (J. ACM 1995); Khot et al. (SIAM J. Comput. 2007); Farhi, Goldstone &amp; Gutmann (arXiv:1411.4028)</td>
+              <td>Goemans-Williamson guarantees &ge;&nbsp;87.856% of the optimum (the best classical guarantee possible if the Unique Games Conjecture holds)</td>
+              <td>The exact optimum is NP-hard to compute</td>
+              <td><span class="tag-highlight">QAOA, depth 1, 3-regular graphs</span><br>guaranteed &ge;&nbsp;69.24%; higher depths can do better, but no proven advantage over Goemans-Williamson</td>
+              <td>Goemans &amp; Williamson (J. ACM 1995); Khot et al. (SIAM J. Comput. 2007); Farhi, Goldstone &amp; Gutmann (arXiv 1411.4028)</td>
             </tr>
             <tr>
               <td><strong>Principal component analysis</strong><br><span style="font-size: 0.85em; color: var(--text-muted);">\(d\)-dimensional data</span></td>
               <td>Polynomial in \(d\)</td>
-              <td>&mdash;</td>
-              <td><span class="tag-highlight">qPCA: polylog(\(d\))</span><br>only if the data are already available as quantum states; classical &ldquo;dequantised&rdquo; algorithms match this under comparable access</td>
+              <td>No exact benchmark</td>
+              <td><span class="tag-highlight">qPCA scales as polylog(\(d\))</span><br>only if the data are already available as quantum states; classical &ldquo;dequantised&rdquo; algorithms match this under comparable access</td>
               <td>Lloyd, Mohseni &amp; Rebentrost (Nat. Phys. 2014); Tang (PRL 2021)</td>
             </tr>
           </tbody>
@@ -281,7 +281,7 @@
             Submit your research inquiries, technical architecture questions, or quantum compute requests below.
           </p>
           <p style="margin-top: 12px; font-size: 0.95rem; color: var(--text-secondary);">
-            Direct Email Inquiry: <a href="mailto:info@laqumo.com" style="color: var(--accent-white); text-decoration: underline; font-weight: 500;">info@laqumo.com</a>
+            Or write to us directly at <a href="mailto:info@laqumo.com" style="color: var(--accent-white); text-decoration: underline; font-weight: 500;">info@laqumo.com</a>
           </p>
         </div>
 
@@ -328,12 +328,16 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="brand">
-        <div class="brand-icon"><svg class="brand-q" viewBox="39 -646 721.1428571428571 851" aria-hidden="true" focusable="false"><path transform="scale(1,-1)" d="M481 10Q508 -44 546.5 -86.0Q585 -128 628.0 -151.5Q671 -175 710 -175Q720 -175 729.0 -174.5Q738 -174 745 -173Q748 -171 749.5 -176.5Q751 -182 749 -183Q730 -188 709.5 -191.5Q689 -195 667 -195Q617 -195 562.5 -172.0Q508 -149 457.0 -105.5Q406 -62 365 2ZM366 -12Q294 -12 235.5 13.5Q177 39 135.5 84.0Q94 129 71.5 187.5Q49 246 49 312Q49 393 80.5 454.0Q112 515 164.0 555.5Q216 596 278.0 616.0Q340 636 401 636Q475 636 533.5 609.5Q592 583 633.0 538.0Q674 493 695.5 436.0Q717 379 717 319Q717 249 689.0 189.0Q661 129 612.5 84.0Q564 39 500.5 13.5Q437 -12 366 -12ZM400 12Q460 12 507.5 44.0Q555 76 582.5 138.5Q610 201 610 290Q610 383 580.0 455.0Q550 527 494.0 568.5Q438 610 360 610Q263 610 209.5 540.5Q156 471 156 348Q156 276 174.0 214.5Q192 153 224.5 107.0Q257 61 301.5 36.5Q346 12 400 12Z"/></svg></div>
+        <div class="brand-icon"><svg class="brand-q" viewBox="49 -636 1402.8 881" aria-hidden="true" focusable="false"><path transform="scale(1,-1)" d="M292 12Q321 7 361.0 3.0Q401 -1 451 4Q519 -40 612.5 -80.5Q706 -121 812.0 -152.5Q918 -184 1025.5 -201.5Q1133 -219 1228 -219Q1366 -219 1447 -194Q1449 -193 1451.0 -198.5Q1453 -204 1450 -205Q1433 -211 1398.5 -220.5Q1364 -230 1309.0 -237.5Q1254 -245 1176 -245Q1105 -245 1013.5 -235.0Q922 -225 812.0 -197.5Q702 -170 572.0 -119.5Q442 -69 292 12ZM366 -12Q294 -12 235.5 13.5Q177 39 135.5 84.0Q94 129 71.5 187.5Q49 246 49 312Q49 393 80.5 454.0Q112 515 164.0 555.5Q216 596 278.0 616.0Q340 636 401 636Q475 636 533.5 609.5Q592 583 633.0 538.0Q674 493 695.5 436.0Q717 379 717 319Q717 249 689.0 189.0Q661 129 612.5 84.0Q564 39 500.5 13.5Q437 -12 366 -12ZM401 9Q469 9 523.0 41.5Q577 74 609.0 137.0Q641 200 641 291Q641 385 606.5 457.5Q572 530 508.5 571.5Q445 613 359 613Q248 613 186.5 541.5Q125 470 125 347Q125 276 144.5 214.5Q164 153 201.0 106.5Q238 60 289.0 34.5Q340 9 401 9Z"/></svg></div>
         <span class="brand-text">LaQuMo</span>
       </div>
 
       <div style="font-size:0.88rem; color:var(--text-secondary);">
-        Direct Inquiry: <a href="mailto:info@laqumo.com" style="color:var(--accent-white); text-decoration:none; font-weight:600;">info@laqumo.com</a>
+        Write to us at <a href="mailto:info@laqumo.com" style="color:var(--accent-white); text-decoration:none; font-weight:600;">info@laqumo.com</a>
+        <span class="footer-social">
+          <a href="https://x.com/LaQuMo" target="_blank" rel="noopener" aria-label="LaQuMo on X" title="LaQuMo on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.youtube.com/@LaQuMo" target="_blank" rel="noopener" aria-label="LaQuMo on YouTube" title="LaQuMo on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </span>
       </div>
 
       <div class="footer-copy">
